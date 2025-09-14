@@ -136,4 +136,15 @@ body {
     font-size: 2rem;
     cursor: pointer;
   }
-  
+  /* Añadir estos estilos para el modal */
+  .modal-content {
+    position: relative;
+  }
+
+  .close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 2rem;
+    cursor: pointer;
+  }             
